@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds a test library from a music.json playlist manifest (the format the
-# ankush.one site uses: tracks with videoId, title, artist, durationSec and a
+# ankushkun.com site uses: tracks with videoId, title, artist, durationSec and a
 # thumb path). Audio is fetched with yt-dlp as MP3 and tagged with the
 # manifest's title and artist, a compilation album name, the track number and
 # the cover from the manifest's covers folder.

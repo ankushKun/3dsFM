@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ankush.one/3dsFM/"><b>Website</b></a> &nbsp;•&nbsp;
+  <a href="https://ankushkun.com/3dsFM/"><b>Website</b></a> &nbsp;•&nbsp;
   <a href="#-features">Features</a> &nbsp;•&nbsp;
   <a href="#-install">Install</a> &nbsp;•&nbsp;
   <a href="#-using-3dsfm">Usage</a> &nbsp;•&nbsp;
@@ -114,7 +114,7 @@ flowchart LR
 - The console's DSP firmware dumped once with [DSP1](https://github.com/zoogie/DSP1) to `sdmc:/3ds/dspfirm.cdc` (most homebrew setups already have it)
 - `3dsFM.3dsx` or `3dsFM.cia` from the [releases page](https://github.com/ankushKun/3dsFM/releases), or your own build (see [Building](#%EF%B8%8F-building))
 
-The [website](https://ankush.one/3dsFM/) has QR codes that install the latest release straight from FBI.
+The [website](https://ankushkun.com/3dsFM/) has QR codes that install the latest release straight from FBI.
 
 **Homebrew Launcher (.3dsx)**
 
@@ -375,5 +375,5 @@ The full plan and the decisions behind it live in [docs/PLAN.md](docs/PLAN.md); 
 
 <p align="center">
   <img src="resources/icon-3dsfm.png" width="48" alt="3dsFM icon"><br>
-  Made by <a href="https://ankush.one">ankushKun</a> &nbsp;•&nbsp; <a href="https://github.com/ankushKun">GitHub</a> &nbsp;•&nbsp; <a href="https://x.com/ankushKun_">X</a>
+  Made by <a href="https://ankushkun.com">ankushKun</a> &nbsp;•&nbsp; <a href="https://github.com/ankushKun">GitHub</a> &nbsp;•&nbsp; <a href="https://x.com/ankushKun_">X</a>
 </p>
